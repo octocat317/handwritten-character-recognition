@@ -1,0 +1,21 @@
+# Dataset
+data/
+src/data/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+test_torch.py
+
+# OS files
+.DS_Store
