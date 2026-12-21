@@ -1,6 +1,7 @@
 import torch
 from torchvision import datasets, transforms
 import matplotlib.pyplot as plt
+import random
 
 # Convert images into PyTorch tensors
 # transform = transforms.ToTensor()
@@ -27,14 +28,6 @@ image, label = train_dataset[0]
 print("Image shape:", image.shape)
 print("Label:", label)
 print("Pixel range:", image.min().item(), image.max().item())
-
-# Display sample image
-# plt.imshow(image.squeeze(), cmap="gray")
-# plt.title(f"Label: {label}")
-# plt.axis("off")
-# plt.show()
-
-import random
 
 # Display 25 randomly selected samples
 fig, axes = plt.subplots(5, 5, figsize=(10, 10))
